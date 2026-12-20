@@ -135,13 +135,22 @@ def escribe_shp(base, feats):
 def mapa(ruta, ents, titulo):
     import matplotlib; matplotlib.use('Agg'); import matplotlib.pyplot as plt
     col = plt.get_cmap('tab10'); fig, ax = plt.subplots(figsize=(9, 13))
+    import math
+    polar = min(shape(f['geometry']).bounds[1] for _, _, f in ents) < -85   # un sector que llega al polo solo se ve bien en proyección polar (acimutal equidistante)
+    def P(l):
+        if not polar: return l.xy
+        l = l.segmentize(0.5); return ([(90 + y) * math.sin(math.radians(x)) for x, y in l.coords], [(90 + y) * math.cos(math.radians(x)) for x, y in l.coords])
     for i, (cat, _, f) in enumerate(ents):
         g = shape(f['geometry']); c = col(i % 10)
         for q in getattr(g, 'geoms', [g]):
-            if q.geom_type == 'Polygon': ax.fill(*q.exterior.xy, color=c, alpha=0.35, lw=0)
-            else: ax.plot(*q.xy, color=c, lw=1.6 if cat == 'trazados' else 1.0, ls='-' if cat == 'trazados' else '--')
+            if q.geom_type == 'Polygon': ax.fill(*P(q.exterior), color=c, alpha=0.35, lw=0)
+            else: ax.plot(*P(q), color=c, lw=1.6 if cat == 'trazados' else 1.0, ls='-' if cat == 'trazados' else '--')
         ax.plot([], [], color=c, lw=6 if cat == 'zonas' else 2, alpha=0.5 if cat == 'zonas' else 1, label=f['properties']['nombre'][:60])
-    import math; y0, y1 = ax.get_ylim(); ax.set_aspect(1 / math.cos(math.radians((y0 + y1) / 2)));ax.set_title(titulo); ax.legend(fontsize=7, loc='lower left', bbox_to_anchor=(1.02, 0)); ax.grid(alpha=0.3)
+    if polar:
+        t = [math.radians(a) for a in range(361)]; ax.set_aspect(1); ax.set_xticks([]); ax.set_yticks([])
+        for r in (30, 60): ax.plot([r * math.sin(a) for a in t], [r * math.cos(a) for a in t], color='gray', lw=0.5, ls=':'); ax.text(0, r, '%d° S' % (90 - r), fontsize=7, color='gray')
+    else: y0, y1 = ax.get_ylim(); ax.set_aspect(1 / math.cos(math.radians((y0 + y1) / 2)))
+    ax.set_title(titulo); ax.legend(fontsize=7, loc='lower left', bbox_to_anchor=(1.02, 0)); ax.grid(alpha=0.3)
     fig.savefig(ruta, dpi=110, bbox_inches='tight'); plt.close(fig)
 
 def catalogo(c):
