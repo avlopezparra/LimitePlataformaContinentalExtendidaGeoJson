@@ -1,0 +1,135 @@
+[
+ {
+  "nombre": "Zona Económica Exclusiva y Plataforma Continental de Argentina (200 millas)",
+  "grupo": "Disputa por la plataforma continental extendida en el Mar de la Zona Austral entre Argentina y Chile",
+  "km2": 1171937.0,
+  "categoria": "zonas",
+  "archivo": "zona_economica_exclusiva_y_plataforma_continental_de_argentina_200_mil"
+ },
+ {
+  "nombre": "Zona Económica Exclusiva y Plataforma Continental de Chile Continental e Insular (200 millas)",
+  "grupo": "Disputa por la plataforma continental extendida en el Mar de la Zona Austral entre Argentina y Chile",
+  "km2": 2473958.6,
+  "categoria": "zonas",
+  "archivo": "zona_economica_exclusiva_y_plataforma_continental_de_chile_continental"
+ },
+ {
+  "nombre": "«Medialuna» reclamada por Chile como Plataforma Continental y por Argentina como Plataforma Continental Extendida",
+  "grupo": "Disputa por la plataforma continental extendida en el Mar de la Zona Austral entre Argentina y Chile",
+  "km2": 6020.9,
+  "categoria": "zonas",
+  "archivo": "medialuna_reclamada_por_chile_como_plataforma_continental_y_por_argent"
+ },
+ {
+  "nombre": "Zona Económica Exclusiva y Plataforma Continental disputada entre Argentina y el Reino Unido",
+  "grupo": "Disputa por la plataforma continental extendida en el Mar de la Zona Austral entre Argentina y Chile",
+  "km2": 1388631.8,
+  "categoria": "zonas",
+  "archivo": "zona_economica_exclusiva_y_plataforma_continental_disputada_entre_arge"
+ },
+ {
+  "nombre": "Límite Exterior de la Plataforma Continental de Chile (Plataforma Continental Extendida)",
+  "grupo": "Disputa por la plataforma continental extendida en el Mar de la Zona Austral entre Argentina y Chile",
+  "km2": 42134.0,
+  "categoria": "zonas",
+  "archivo": "limite_exterior_de_la_plataforma_continental_de_chile_plataforma_conti"
+ },
+ {
+  "nombre": "Plataforma Continental de Chile Continental, proyección desde las Islas Diego Ramírez (200 millas)",
+  "grupo": "Disputa por la plataforma continental extendida en el Mar de la Zona Austral entre Argentina y Chile",
+  "km2": 23772.8,
+  "categoria": "zonas",
+  "archivo": "plataforma_continental_de_chile_continental_proyeccion_desde_las_islas"
+ },
+ {
+  "nombre": "Plataforma Continental Extendida en Isla de Pascua y Salas y Gómez, Chile",
+  "grupo": "Disputa por la plataforma continental extendida en el Mar de la Zona Austral entre Argentina y Chile",
+  "km2": 405628.3,
+  "categoria": "zonas",
+  "archivo": "plataforma_continental_extendida_en_isla_de_pascua_y_salas_y_gomez_chi"
+ },
+ {
+  "nombre": "Plataforma Continental Extendida reclamada por Argentina",
+  "grupo": "Disputa por la plataforma continental extendida en el Mar de la Zona Austral entre Argentina y Chile",
+  "km2": 1084245.8,
+  "categoria": "zonas",
+  "archivo": "plataforma_continental_extendida_reclamada_por_argentina"
+ },
+ {
+  "nombre": "Zona Económica Exclusiva y Plataforma Continental reclamada por Chile en la Antártica",
+  "grupo": "Disputa por la plataforma continental extendida en el Mar de la Zona Austral entre Argentina y Chile",
+  "km2": 2086755.4,
+  "categoria": "zonas",
+  "archivo": "zona_economica_exclusiva_y_plataforma_continental_reclamada_por_chile_"
+ },
+ {
+  "nombre": "Zona Económica Exclusiva y Plataforma Continental reclamada por Argentina y el Reino Unido en la Antártica",
+  "grupo": "Disputa por la plataforma continental extendida en el Mar de la Zona Austral entre Argentina y Chile",
+  "km2": 2227902.6,
+  "categoria": "zonas",
+  "archivo": "zona_economica_exclusiva_y_plataforma_continental_reclamada_por_argent"
+ },
+ {
+  "nombre": "Límite Exterior de la Plataforma Continental reclamado por Chile en la Antártica (Plataforma Continental Extendida)",
+  "grupo": "Disputa por la plataforma continental extendida en el Mar de la Zona Austral entre Argentina y Chile",
+  "km2": 222681.0,
+  "categoria": "zonas",
+  "archivo": "limite_exterior_de_la_plataforma_continental_reclamado_por_chile_en_la"
+ },
+ {
+  "nombre": "Plataforma Continental Extendida reclamada por Argentina en la Antártica",
+  "grupo": "Disputa por la plataforma continental extendida en el Mar de la Zona Austral entre Argentina y Chile",
+  "km2": 617142.6,
+  "categoria": "zonas",
+  "archivo": "plataforma_continental_extendida_reclamada_por_argentina_en_la_antarti"
+ },
+ {
+  "nombre": "Zona Económica Exclusiva y Plataforma Continental reclamada por el Reino Unido en la Antártica",
+  "grupo": "Disputa por la plataforma continental extendida en el Mar de la Zona Austral entre Argentina y Chile",
+  "km2": 258806.8,
+  "categoria": "zonas",
+  "archivo": "zona_economica_exclusiva_y_plataforma_continental_reclamada_por_el_rei"
+ },
+ {
+  "nombre": "Límite de 1984 en el mar abierto",
+  "grupo": "Disputa por la plataforma continental extendida en el Mar de la Zona Austral entre Argentina y Chile",
+  "km": 505.9,
+  "categoria": "limites",
+  "archivo": "limite_de_1984_en_el_mar_abierto"
+ },
+ {
+  "nombre": "Límite marítimo entre Chile y Perú (2014)",
+  "grupo": "Disputa por la plataforma continental extendida en el Mar de la Zona Austral entre Argentina y Chile",
+  "km": 448.8,
+  "categoria": "limites",
+  "archivo": "limite_maritimo_entre_chile_y_peru_2014"
+ },
+ {
+  "nombre": "Límite oriental del Estrecho de Magallanes",
+  "grupo": "Disputa por la plataforma continental extendida en el Mar de la Zona Austral entre Argentina y Chile",
+  "km": 31.7,
+  "categoria": "limites",
+  "archivo": "limite_oriental_del_estrecho_de_magallanes"
+ },
+ {
+  "nombre": "Territorio Chileno Antártico (límite)",
+  "grupo": "Disputa por la plataforma continental extendida en el Mar de la Zona Austral entre Argentina y Chile",
+  "km": 6695.6,
+  "categoria": "trazados",
+  "archivo": "territorio_chileno_antartico_limite"
+ },
+ {
+  "nombre": "Reclamación de Argentina en la Antártica",
+  "grupo": "Disputa por la plataforma continental extendida en el Mar de la Zona Austral entre Argentina y Chile",
+  "km": 6694.1,
+  "categoria": "trazados",
+  "archivo": "reclamacion_de_argentina_en_la_antartica"
+ },
+ {
+  "nombre": "Reclamación Antártica Británica",
+  "grupo": "Disputa por la plataforma continental extendida en el Mar de la Zona Austral entre Argentina y Chile",
+  "km": 6694.3,
+  "categoria": "trazados",
+  "archivo": "reclamacion_antartica_britanica"
+ }
+]
